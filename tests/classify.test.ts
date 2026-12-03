@@ -134,6 +134,8 @@ describe('config/judge/rules.json の公開方針ルール', () => {
   it('モンストジェネレーション・モンパスお試しは表示、守護獣の初登場・獣神化の解禁告知は非表示', () => {
     expect(k('ガチャ「モンストジェネレーション」開催！')).toEqual({ decision: 'on', rule: 'monst-generation' });
     expect(k('ガチャ「モンストジェネレーション」開催！ 10連ガチャ値引き券対象！')).toEqual({ decision: 'on', rule: 'monst-generation' });
+    expect(k('ガチャ「水の遊宴」12/4より開催！10連ガチャ値引き券対象！')).toEqual({ decision: 'on', rule: 'gacha-discount-target' });
+    expect(k('お得に引ける「10連ガチャ値引き券」登場!', 'campaign').decision).not.toBe('on');
     expect(k('【イベント名】モンパスお試しキャンペーンが開催！', 'campaign')).toEqual({ decision: 'on', rule: 'monpass-trial' });
     expect(k('守護獣「サンプル」が初登場！').decision).toBe('off');
     expect(k('「サンプル」の獣神化・改が解禁！', 'update').decision).toBe('off');

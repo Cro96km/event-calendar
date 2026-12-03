@@ -111,7 +111,9 @@ export function gachaEra(name: string): number {
  */
 export function gachaGroup(e: { category: string; name: string; title?: string; character?: { kind: string } }): string | null {
   if (e.character !== undefined) return e.character.kind === '新限定' ? GACHA_DEFAULT : CHARACTER_EVOLUTION;
-  if (!e.name.includes('ガチャ') || order.classify.gacha.not_gacha.some((k) => e.name.includes(k))) return null;
+  // 「ガチャ「X」…10連ガチャ値引き券対象!」は定例ガチャ本体の告知(値引き券の告知そのものではない)なので、この語は除外語の判定から外す
+  const nameForNot = e.name.replace('値引き券対象', '');
+  if (!e.name.includes('ガチャ') || order.classify.gacha.not_gacha.some((k) => nameForNot.includes(k))) return null;
   if (e.category === 'collab') return e.name.startsWith('ガチャ「') ? GACHA_EVENT : null;
   if (regularGachaIndex(e.name) >= 0) return GACHA_REGULAR_GROUP;
   const t = e.title ?? '';

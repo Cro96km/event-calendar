@@ -183,7 +183,7 @@
       "confirmed": true
     },
     "event::「」「」期間限定で登場！ミッションクリアで「」も！": {
-      "decision": "off",
+      "decision": "on",
       "example": "「覇者の塔」「覇者の塔シーズンズ」期間限定で登場！ミッションクリアで「★6確定ガチャ」も！",
       "confirmed": true
     },
