@@ -15,6 +15,7 @@
     { "name": "monpass-trial", "decision": "on", "title_includes": ["モンパスお試しキャンペーン"] },
     { "name": "guardian-debut", "decision": "off", "title_regex": "守護獣.*初登場" },
     { "name": "unlock-announce", "decision": "off", "title_regex": "獣神化.*解禁" },
+    { "name": "gacha-discount-target", "decision": "on", "category": ["event"], "title_regex": "^ガチャ「[^」]+」.*値引き券対象" },
     { "name": "gacha-on", "decision": "on", "category": ["event", "campaign"], "title_regex": "^(?!.*(ガチャも|ガチャ」も|値引き券|ガチャが引ける|ガチャを引こう|つみたて|おひとり様|対象ガチャ|OFF|プレゼント)).*ガチャ" },
     { "name": "collab-category", "decision": "off", "category": ["collab"] },
     { "name": "collab-keyword", "decision": "off", "title_includes": ["コラボ"] },

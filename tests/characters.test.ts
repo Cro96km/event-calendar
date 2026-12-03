@@ -225,6 +225,11 @@ describe('キャラクターの小見出し・並び・詳細', () => {
     expect(g.rows.map((r) => gachaGroup(r[0]!.event))).toEqual(['進化', '進化', '進化', '期間限定ガチャ']);
   });
 
+  it('値引き券対象の定例ガチャ告知はガチャ扱い、値引き券そのものの告知は対象外', () => {
+    expect(gachaGroup({ category: 'event', name: 'ガチャ「水の遊宴」12/4より開催！10連ガチャ値引き券対象！ #1' })).not.toBeNull();
+    expect(gachaGroup({ category: 'campaign', name: 'お得に引ける10連ガチャ値引き券' })).toBeNull();
+  });
+
   it('進化のバーは解禁日の1日分(列の左端から右端まで)', () => {
     const e = events.find((x) => x.name.startsWith('同日の昼'))!;
     const b = ganttSections([e], days)[0]!.rows[0]![0]!;
