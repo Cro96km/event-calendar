@@ -1,0 +1,26 @@
+{
+  "id": "20261130_1",
+  "url": "https://www.monster-strike.com/news/20261130_1.html",
+  "title": "【2026年12月のガチャギフト】★6キャラ1体確定10連ガチャがフレンドに贈れる！",
+  "category": "event",
+  "categories": [
+    "event"
+  ],
+  "published": "2026-11-30",
+  "fetched_at": "2026-12-03T21:54:38+09:00",
+  "lastmod": "2026-11-30T14:59:15+09:00",
+  "content_hash": "sha256:915a53c2d66ed15d86007f083005c1c51cf4d8eecd0832d2c635d2e843f7d249",
+  "parse_status": "ok",
+  "events": [
+    {
+      "id": "20261130_1#0",
+      "name": "「2026年12月のガチャギフト」詳細",
+      "label": "販売期間",
+      "start": "2026-12-01T04:00:00+09:00",
+      "end": "2027-01-01T03:59:00+09:00",
+      "raw": "2026年12月1日(火)4:00〜2027年1月1日(金)3:59",
+      "title_named": true
+    }
+  ],
+  "reward_until": null
+}
