@@ -1,0 +1,27 @@
+{
+  "id": "20261203_3",
+  "url": "https://www.monster-strike.com/news/20261203_3.html",
+  "title": "超究極・兵クエスト（無明）が12/11より期間限定で出現！",
+  "category": "event",
+  "categories": [
+    "event"
+  ],
+  "published": "2026-12-03",
+  "fetched_at": "2026-12-03T21:54:26+09:00",
+  "lastmod": "2026-12-03T16:51:04+09:00",
+  "content_hash": "sha256:5348e966c0135b650722411a7b1dd5e88ae3add4d6b644f9b086eeefc3113ee1",
+  "parse_status": "ok",
+  "events": [
+    {
+      "id": "20261203_3#0",
+      "name": "超究極・兵クエスト（無明）が12/11より期間限定で出現！ #1",
+      "label": "クエスト出現期間",
+      "start": "2026-12-11T19:00:00+09:00",
+      "end": "2027-03-02T11:59:00+09:00",
+      "raw": "2026年12月11日(金)19:00〜2027年3月2日(火)11:59",
+      "title_named": true,
+      "color": "#a237c3"
+    }
+  ],
+  "reward_until": null
+}

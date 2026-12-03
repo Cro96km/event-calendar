@@ -1,0 +1,26 @@
+{
+  "id": "20261202_1",
+  "url": "https://www.monster-strike.com/news/20261202_1.html",
+  "title": "ガチャ「オリエンタル・トラベラーズ」12/3より開催！10連ガチャ値引き券対象！",
+  "category": "event",
+  "categories": [
+    "event"
+  ],
+  "published": "2026-12-02",
+  "fetched_at": "2026-12-03T21:54:34+09:00",
+  "lastmod": "2026-12-02T17:13:39+09:00",
+  "content_hash": "sha256:0eb0e6ed0e7f0ad88a6cdd204684997a1315d6c918ab7ac5d19fc907edadb33d",
+  "parse_status": "ok",
+  "events": [
+    {
+      "id": "20261202_1#0",
+      "name": "ガチャ「オリエンタル・トラベラーズ」12/3より開催！10連ガチャ値引き券対象！ #1",
+      "label": "開催期間",
+      "start": "2026-12-03T12:00:00+09:00",
+      "end": "2026-12-05T11:59:00+09:00",
+      "raw": "2026年12月3日(木)12:00〜12月5日(土)11:59",
+      "title_named": true
+    }
+  ],
+  "reward_until": null
+}
