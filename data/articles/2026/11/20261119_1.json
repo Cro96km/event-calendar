@@ -7,9 +7,9 @@
     "event"
   ],
   "published": "2026-11-19",
-  "fetched_at": "2026-12-03T21:55:04+09:00",
-  "lastmod": "2026-12-02T11:59:49+09:00",
-  "content_hash": "sha256:867c047c168d0ea077e08347d5384f42c3e0c2a32ed6130e922ddd2dd43d9aa8",
+  "fetched_at": "2026-12-11T11:27:39+09:00",
+  "lastmod": "2026-12-10T17:22:07+09:00",
+  "content_hash": "sha256:c37db5a6a1b7fdf4c48e64d83cb6c6098152d8215659043f41314d427e763465",
   "parse_status": "ok",
   "events": [
     {
