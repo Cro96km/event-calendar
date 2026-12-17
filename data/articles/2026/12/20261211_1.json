@@ -1,0 +1,26 @@
+{
+  "id": "20261211_1",
+  "url": "https://www.monster-strike.com/news/20261211_1.html",
+  "title": "ガチャ「RED STARS」12/14より開催！10連ガチャ値引き券対象！",
+  "category": "event",
+  "categories": [
+    "event"
+  ],
+  "published": "2026-12-11",
+  "fetched_at": "2026-12-18T00:42:29+09:00",
+  "lastmod": "2026-12-11T16:39:56+09:00",
+  "content_hash": "sha256:3b9ee03a190af4e8cbfaeb1c12c06d88c21c577b6090c305492699658057b584",
+  "parse_status": "ok",
+  "events": [
+    {
+      "id": "20261211_1#0",
+      "name": "ガチャ「RED STARS」12/14より開催！10連ガチャ値引き券対象！ #1",
+      "label": "開催期間",
+      "start": "2026-12-14T12:00:00+09:00",
+      "end": "2026-12-16T11:59:00+09:00",
+      "raw": "2026年12月14日(月)12:00〜12月16日(水)11:59",
+      "title_named": true
+    }
+  ],
+  "reward_until": null
+}

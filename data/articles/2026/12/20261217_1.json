@@ -1,0 +1,26 @@
+{
+  "id": "20261217_1",
+  "url": "https://www.monster-strike.com/news/20261217_1.html",
+  "title": "【みんなの銀行】期間限定 年末年始キャンペーンを12/17より開催！",
+  "category": "web-shop",
+  "categories": [
+    "web-shop"
+  ],
+  "published": "2026-12-17",
+  "fetched_at": "2026-12-18T00:42:23+09:00",
+  "lastmod": "2026-12-17T10:18:56+09:00",
+  "content_hash": "sha256:565edcada7c6815e1f7ee38109e37831b54fc358dc3f61d12e05687c16cd09d5",
+  "parse_status": "ok",
+  "events": [
+    {
+      "id": "20261217_1#0",
+      "name": "【みんなの銀行】期間限定 年末年始キャンペーンを12/17より開催！ #1",
+      "label": "開催期間",
+      "start": "2026-12-17T00:00:00+09:00",
+      "end": "2027-01-31T23:59:00+09:00",
+      "raw": "2026年12月17日(木)0:00〜2027年1月31日(日)23:59",
+      "title_named": true
+    }
+  ],
+  "reward_until": null
+}
