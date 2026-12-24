@@ -1,0 +1,26 @@
+{
+  "id": "20261224_5",
+  "url": "https://www.monster-strike.com/news/20261224_5.html",
+  "title": "「絶級トーナメント」が12/26 12時より期間限定で登場！",
+  "category": "event",
+  "categories": [
+    "event"
+  ],
+  "published": "2026-12-24",
+  "fetched_at": "2026-12-25T01:14:24+09:00",
+  "lastmod": "2026-12-24T17:13:55+09:00",
+  "content_hash": "sha256:6241582489867f51771f7b27d001b880a6f653f23dcad54b263cf6173536ece7",
+  "parse_status": "ok",
+  "events": [
+    {
+      "id": "20261224_5#0",
+      "name": "「絶級トーナメント」が12/26 12時より期間限定で登場！ #1",
+      "label": "出現期間",
+      "start": "2026-12-26T12:00:00+09:00",
+      "end": "2027-01-06T11:59:00+09:00",
+      "raw": "2026年12月26日(土)12:00〜2027年1月6日(水)11:59",
+      "title_named": true
+    }
+  ],
+  "reward_until": null
+}
